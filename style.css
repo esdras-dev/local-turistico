@@ -1,5 +1,62 @@
-/* * {
+* {
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-} */
+}
+
+:root {
+     font-family: "Open Sans", sans-serif;
+}
+
+body {
+    height: 100vh;
+}
+
+#container {
+    /*width: 100% (largura padrão de uma div), então o auto não tem efeito visível.*/
+    width: 1120px;
+    margin: 88px auto 137px;
+    padding: 40px;
+}
+
+#title-page {
+    margin-bottom: 40px;
+    
+}
+ h1 {
+    color: #1b1b1b;
+ }
+
+#title-page p {
+    margin-bottom: 16px;
+    font-weight: bold;
+    font-size: 16px;
+    color: #E1624F;
+}
+
+#Busan-description {
+    margin: 40px 0;
+}
+
+#Busan-description img {
+    height: 600px;
+    border-radius: 28px;
+}
+
+#Busan-description p {
+    margin-top: 16px;
+    text-align: center;
+}
+
+hr {
+    color: #d9d9d9;
+
+}
+
+#visitation-sites {
+    gap: 64px;
+}
+
+#intro-visitation {
+    margin: 64px 0 64px;
+}
